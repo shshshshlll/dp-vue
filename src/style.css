@@ -1,0 +1,75 @@
+:root {
+  --wechat-green: #07c160;
+  --wechat-green-deep: #06ad56;
+  --wechat-green-soft: #e8f8ef;
+  --page-top: #f4fbf7;
+  --page-bottom: #eef2f0;
+  --card: rgba(255, 255, 255, 0.94);
+  --card-strong: #ffffff;
+  --card-radius: 8px;
+  --text-main: #1f2a22;
+  --text-sub: #6f7b74;
+  --text-faint: #9aa69d;
+  --line: #dfe9e2;
+  --shadow: 0 24px 70px rgba(19, 58, 33, 0.12);
+  --font-sans:
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC',
+    sans-serif;
+
+  font-family: var(--font-sans);
+  color: var(--text-main);
+  background: #f2f4f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  height: 100%;
+  min-height: 100dvh;
+  min-width: 316px;
+  overflow-x: auto;
+}
+
+body {
+  color: var(--text-main);
+  background: #f2f4f7;
+  overflow: hidden;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+input {
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text-main);
+}
+
+input::placeholder {
+  color: #b2bbb5;
+}
+
+a {
+  color: var(--wechat-green-deep);
+  text-decoration: none;
+}
+
+#app {
+  width: 100%;
+}

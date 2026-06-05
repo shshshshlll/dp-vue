@@ -1,0 +1,28 @@
+13800138000
+
+export const requestSamples = {
+  sendCode: {
+    method: 'POST',
+    url: '/user/code',
+    query: {
+      phone: '13800138000',
+    },
+  },
+  loginByCode: {
+    method: 'POST',
+    url: '/user/login',
+    body: {
+      phone: '13800138000',
+      code: '123456',
+      password: '',
+    },
+  },
+  loginByPassword: {
+    method: 'POST',
+    url: '/user/login',
+    body: {
+      phone: '13800138000',
+      code: '',
+      password: 'abc123',
+    },
+    note: '当前后端 DTO 有 password 字段，但实现尚未真正支持密码校验。',
